@@ -2,7 +2,7 @@ pyserial>=3.5
 pywifi
 requests
 wcwidth
-PyYAML>=6.0.3
+PyYAML>=6.0.4
 fastmcp>=0.1.0
 starlette
 uvicorn
